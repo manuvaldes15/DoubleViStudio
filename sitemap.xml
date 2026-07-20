@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+  <!-- Páginas principales -->
+  <url>
+    <loc>https://doublevistudio.com/</loc>
+    <lastmod>2025-06-19</lastmod>
+    <priority>1.00</priority>
+  </url>
+
+  <url>
+    <loc>https://doublevistudio.com/about</loc>
+    <lastmod>2025-06-19</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://doublevistudio.com/home</loc>
+    <lastmod>2025-06-19</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <url>
+    <loc>https://doublevistudio.com/packages</loc>
+    <lastmod>2025-06-19</lastmod>
+    <priority>0.80</priority>
+  </url>
+
+  <!-- Demos -->
+  <url>
+    <loc>https://doublevistudio.com/demos/demo1/index.html</loc>
+    <lastmod>2025-06-19</lastmod>
+    <priority>0.60</priority>
+  </url>
+
+  <url>
+    <loc>https://doublevistudio.com/demos/demo2/index.php</loc>
+    <lastmod>2025-06-19</lastmod>
+    <priority>0.60</priority>
+  </url>
+
+  <url>
+    <loc>https://doublevistudio.com/demos/JaFood/index.php</loc>
+    <lastmod>2025-06-19</lastmod>
+    <priority>0.60</priority>
+  </url>
+
+</urlset>
